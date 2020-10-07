@@ -32,7 +32,7 @@ These files contain the json representation of the **non-hereditary traits** of 
 
 **Structural syntax** :
 
-![](https://raw.githubusercontent.com/sayansil/Ecosystem/master/docs/syntax_chromosome.jpeg)
+![](https://raw.githubusercontent.com/sayansil/Ecosystem/master/docs/res/syntax_chromosome.jpeg)
 
 Set of finite values that exhaustively define all hereditary traits (or possible traits) in an organism, which does not change during their lifetime. The smallest unit of a chromosome is called a gene. The final bit in chromosome shall represent the gender of the organism.
 
@@ -42,13 +42,13 @@ Set of finite values that exhaustively define all hereditary traits (or possible
 
 **Structural syntax** :
 
-![](https://raw.githubusercontent.com/sayansil/Ecosystem/master/docs/syntax_nh.jpeg)
+![](https://raw.githubusercontent.com/sayansil/Ecosystem/master/docs/res/syntax_nh.jpeg)
 
 Set of finite values that exhaustively define all non-hereditary traits (or possible traits) in an organism, which are learned and updated gradually throughout their lifetime as a function of time.
 
 **Example traits:**
 
-![](https://raw.githubusercontent.com/sayansil/Ecosystem/master/docs/example_nh.jpeg)
+![](https://raw.githubusercontent.com/sayansil/Ecosystem/master/docs/res/example_nh.jpeg)
 
 ### 3. Dynamic Traits
 
@@ -56,13 +56,13 @@ Set of finite values that exhaustively define all non-hereditary traits (or poss
 
 **Structural syntax** :
 
-![](https://raw.githubusercontent.com/sayansil/Ecosystem/master/docs/syntax_dynamic.jpeg)
+![](https://raw.githubusercontent.com/sayansil/Ecosystem/master/docs/res/syntax_dynamic.jpeg)
 
 Set of finite values that exhaustively define all dynamic traits (or possible traits) in an organism, which changes rapidly as an effect of interaction with their surroundings as a function of time.
 
 **Example traits:**
 
-![](https://raw.githubusercontent.com/sayansil/Ecosystem/master/docs/example_dynamic.jpeg)
+![](https://raw.githubusercontent.com/sayansil/Ecosystem/master/docs/res/example_dynamic.jpeg)
 
 ### 4. Generation
 
