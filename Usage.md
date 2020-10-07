@@ -12,7 +12,7 @@ sudo apt-get install sqlite3
 In **Archlinux**:
 
 ```shell
-yay -S sqlite
+pacman -S sqlite
 ```
 
 - For parallel execution support, [intel-tbb](https://github.com/oneapi-src/oneTBB) is required. Install it with your favorite package manager in your system.
@@ -28,7 +28,7 @@ sudo apt install libtbb-dev
 In **Archlinux**:
 
 ```shell
-yay -S tbb
+pacman -S tbb
 ```
 
 - For visualization,
