@@ -1,4 +1,8 @@
-<table>
+<p align="center">
+<img height="50" width="50" src="https://raw.githubusercontent.com/sayansil/Ecosystem/master/docs/res/eco_black.png" />
+</p>
+
+<table align="center">
 <tr><th colspan="2">Quick Links</th></tr>
 
 <tr><td>:house:</td><td><a href="https://github.com/sayansil/Ecosystem/wiki">About</a></td></tr>
