@@ -32,9 +32,22 @@ These files contain the json representation of the **non-hereditary traits** of 
 
 **Structural syntax** :
 
-![](https://raw.githubusercontent.com/sayansil/Ecosystem/master/docs/res/syntax_chromosome.jpeg)
+<table>
+  <tr>
+    <th>0</th>
+    <th>1</th>
+    <th>1</th>
+    <th>1</th>
+    <th>0</th>
+    <th>0</th>
+    <th>1</th>
+    <th>...</th>
+    <th>1</th>
+    <th>0</th>
+  </tr>
+</table>
 
-Set of finite values that exhaustively define all hereditary traits (or possible traits) in an organism, which does not change during their lifetime. The smallest unit of a chromosome is called a gene. The final bit in chromosome shall represent the gender of the organism.
+Set of finite values that exhaustively define all hereditary traits (or possible traits) in an organism, which does not change during their lifetime. The smallest unit of a chromosome is called a gene. The final bit in the chromosome shall represent the gender of the organism.
 
 ### 2. Non - hereditary Traits
 
@@ -42,13 +55,27 @@ Set of finite values that exhaustively define all hereditary traits (or possible
 
 **Structural syntax** :
 
-![](https://raw.githubusercontent.com/sayansil/Ecosystem/master/docs/res/syntax_nh.jpeg)
+<table>
+  <tr>
+    <th>15</th>
+    <th>1.1</th>
+    <th>73</th>
+    <th>...</th>
+    <th>1000</th>
+  </tr>
+</table>
 
 Set of finite values that exhaustively define all non-hereditary traits (or possible traits) in an organism, which are learned and updated gradually throughout their lifetime as a function of time.
 
 **Example traits:**
 
-![](https://raw.githubusercontent.com/sayansil/Ecosystem/master/docs/res/example_nh.jpeg)
+|Trait        |Value|
+|-------------|-----|
+|age          |15   |
+|height       |1.1  |
+|weight       |73   |
+|...          |...  |
+|max appetite |1000 |
 
 ### 3. Dynamic Traits
 
@@ -56,13 +83,27 @@ Set of finite values that exhaustively define all non-hereditary traits (or poss
 
 **Structural syntax** :
 
-![](https://raw.githubusercontent.com/sayansil/Ecosystem/master/docs/res/syntax_dynamic.jpeg)
+<table>
+  <tr>
+    <th>45</th>
+    <th>81</th>
+    <th>27</th>
+    <th>...</th>
+    <th>100</th>
+  </tr>
+</table>
 
 Set of finite values that exhaustively define all dynamic traits (or possible traits) in an organism, which changes rapidly as an effect of interaction with their surroundings as a function of time.
 
 **Example traits:**
 
-![](https://raw.githubusercontent.com/sayansil/Ecosystem/master/docs/res/example_dynamic.jpeg)
+|Trait      |Value |
+|-----------|------|
+|speed      |45    |
+|vitality   |81    |
+|stamina    |27    |
+|...        |...   |
+|appetite   |100   |
 
 ### 4. Generation
 
