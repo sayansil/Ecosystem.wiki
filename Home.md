@@ -23,7 +23,8 @@
 
 <div align="justify">
 
-> <p><i><b>“It is not the strongest or the most intelligent who will survive but those who can best manage change.”</b> - Leon C. Megginson</i></p>
+> <p><i><b>“It is not the strongest or the most intelligent who will survive but those who can best manage change.”</b></i></p>
+> - Leon C. Megginson
 
 <p>Environmental data collected worldwide points to one obvious fact: the conditions are going to change drastically over the next 50 - 100 years. Our world today is plagued by a variety of environmental imbalances caused by the harmful activities of humans. Issues like global warming, gradual rising of sea levels, climatic changes, extinction of animals are wreaking havoc. Going by the saying, change is the only aspect of life that is constant, our ability to adapt to change will be thoroughly tested, failing to do so will lead to human extinction.</p>
 
