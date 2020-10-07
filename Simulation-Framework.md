@@ -1,5 +1,5 @@
 
-<p align="center"><img src="https://raw.githubusercontent.com/sayansil/Ecosystem/master/docs/life_cycle.jpeg"/></p>
+<p align="center"><img src="https://raw.githubusercontent.com/sayansil/Ecosystem/master/docs/res/life_cycle.jpeg"/></p>
 
 ## Births
 
@@ -21,9 +21,9 @@ Factors such as _height_ and _weight_ are hugely dependent on the age by a prede
 
 **Some of the age dependencies are shown as follows:**
 
-<p align="center"><img height="400" src="https://raw.githubusercontent.com/sayansil/Ecosystem/master/docs/graph_dp.jpeg"/></p>
-<p align="center"><img height="400" src="https://raw.githubusercontent.com/sayansil/Ecosystem/master/docs/graph_h.jpeg"/></p>
-<p align="center"><img height="400" src="https://raw.githubusercontent.com/sayansil/Ecosystem/master/docs/graph_w.jpeg"/></p>
+<p align="center"><img height="400" src="https://raw.githubusercontent.com/sayansil/Ecosystem/master/docs/res/graph_dp.jpeg"/></p>
+<p align="center"><img height="400" src="https://raw.githubusercontent.com/sayansil/Ecosystem/master/docs/res/graph_h.jpeg"/></p>
+<p align="center"><img height="400" src="https://raw.githubusercontent.com/sayansil/Ecosystem/master/docs/res/graph_w.jpeg"/></p>
 
 Where,
 _a, b, c, d_ ​are **mathematical constants**
