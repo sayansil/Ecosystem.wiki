@@ -24,9 +24,13 @@ Factors such as _height_ and _weight_ are hugely dependent on the age by a prede
 <p align="center"><img height="400" src="https://raw.githubusercontent.com/sayansil/Ecosystem/master/docs/res/graph_dp.jpeg"/></p>
 <p align="center"><img height="400" src="https://raw.githubusercontent.com/sayansil/Ecosystem/master/docs/res/graph_h.jpeg"/></p>
 <p align="center"><img height="400" src="https://raw.githubusercontent.com/sayansil/Ecosystem/master/docs/res/graph_w.jpeg"/></p>
+<p align="center"><img height="400" src="https://raw.githubusercontent.com/sayansil/Ecosystem/master/docs/res/graph_mv.jpeg"/></p>
+<p align="center"><img height="400" src="https://raw.githubusercontent.com/sayansil/Ecosystem/master/docs/res/graph_mst.jpeg"/></p>
+<p align="center"><img height="400" src="https://raw.githubusercontent.com/sayansil/Ecosystem/master/docs/res/graph_msp.jpeg"/></p>
+<p align="center"><img height="400" src="https://raw.githubusercontent.com/sayansil/Ecosystem/master/docs/res/graph_ma.jpeg"/></p>
 
 Where,
-_a, b, c, d_ ​are **mathematical constants**
+_a, b, c, d, e_ ​are **mathematical constants**
 
 <br>
 
@@ -100,8 +104,8 @@ We have opted for a combination of static and dynamic polymorphism for high perf
 
 - The **fitness** of an organism (or unique *Chromosome*) in a species is defined by a **finite** and **exhaustive** set of values or parameters (called *Genes*).
 
-- There will be a **new generation** of organisms every year without fail, unless there are no suitable organisms to breed.
+- There will be a **new generation** of organisms every year without fail unless there are no suitable organisms to breed.
 
-- Organisms of same species may **crossbreed** with their parent or offspring to contribute to the diversity in the genepool.
+- Organisms of the same species may **crossbreed** with their parent or offspring to contribute to the diversity in the gene pool.
 
-- An organism may **survive** multiple generations, however the probability of death increases **exponentially** each passing unit of time.
+- An organism may **survive** multiple generations, however, the probability of death increases **exponentially** each passing unit of time.
