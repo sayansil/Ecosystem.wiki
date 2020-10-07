@@ -91,3 +91,17 @@ The entire Simulation Framework has been divided into a hierarchy of classes to 
 # Implementation details
 
 We have opted for a combination of static and dynamic polymorphism for high performance. Unlike the polymorphic design implemented in strictly Object Oriented languages like JAVA where polymorphism can only be implemented at runtime, in our C++ implementation the calls from Organism -> Animal and Organism -> Plant have all been resolved statically. In the case of Entity -> Organism, we have opted for dynamic polymorphism with pure virtual functions as the algorithms in God class are implemented in terms of an Entity whose type is not known at compile-time. The static polymorphism has been implemented using the well known Curiously Recurring Template Pattern (CRTP) which provides nearly 6x performance gains over dynamic polymorphism when compiler optimization flags and inlining is enabled.
+
+<br>
+
+# Theoretical Assumptions
+
+- The **births** and **deaths** of organisms belonging to a species occur on the same time of the year.
+
+- The **fitness** of an organism (or unique *Chromosome*) in a species is defined by a **finite** and **exhaustive** set of values or parameters (called *Genes*).
+
+- There will be a **new generation** of organisms every year without fail, unless there are no suitable organisms to breed.
+
+- Organisms of same species may **crossbreed** with their parent or offspring to contribute to the diversity in the genepool.
+
+- An organism may **survive** multiple generations, however the probability of death increases **exponentially** each passing unit of time.
