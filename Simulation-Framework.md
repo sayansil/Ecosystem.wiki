@@ -1,7 +1,7 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/sayansil/Ecosystem/master/docs/res/life_cycle.jpeg"/></p>
 
-## Births
+## [Births](https://github.com/sayansil/Ecosystem/blob/master/Cpp/src/god.cpp#L207)
 
 New organisms are spawned at specific locations in the ecosystem based on the values in the `current.json` file of the species. For the very first generation, the locations are randomly selected otherwise the offspring are spawned right between their respective parents’ coordinates.
 
@@ -9,13 +9,13 @@ In case the birth is taking place because of one or more parents, the chromosome
 
 <br>
 
-## Age Increment
+## [Age Increment](https://github.com/sayansil/Ecosystem/blob/master/Cpp/src/god.cpp#L430)
 
 On the mark of every new year, the age of every alive organism in the ecosystem is incremented by 1.
 
 <br>
 
-## Modify age-dependent factors
+## [Modify age-dependent factors](https://github.com/sayansil/Ecosystem/blob/master/Cpp/include/organism.hpp#L325)
 
 Factors such as _height_ and _weight_ are hugely dependent on the age by a predefined function mimicking the actual relationship between them in the real world. In this stage, all such parameters in each organism undergo the changes caused by their age increment in the previous stage.
 
@@ -34,25 +34,25 @@ _a, b, c, d, e_ ​are **mathematical constants**
 
 <br>
 
-## Natural Selection for Death
+## [Natural Selection for Death](https://github.com/sayansil/Ecosystem/blob/master/Cpp/src/god.cpp#L299)
 
 For implementing Genetic Learning over the generations, a fitness factor is maintained throughout the lifespan of an organism determining its fitness to survive the next year in the simulation. Death of an organism is governed by two major factors:
 
-**a) Age**
+**a) [Age](https://github.com/sayansil/Ecosystem/blob/master/Cpp/include/organism.hpp#L42)**
 
-**b) Fitness**
+**b) [Fitness](https://github.com/sayansil/Ecosystem/blob/master/Cpp/include/organism.hpp#L43)**
 
-The weightage of each of the above factors is used to determine the final death factor for an organism, which can be specified by the creator (user) in the `base.json` file. The relationship between death factor and fitness/age is a complex and probabilistic one with its nature tending towards a higher value of death factor for a higher age and lower fitness.
+The weightage of each of the above factors is used to determine the final death factor for an organism, which can be [specified](https://github.com/sayansil/Ecosystem/blob/master/data/templates/json/animal/base.json#L4) by the creator (user) in the `base.json` file. The relationship between death factor and fitness/age is a complex and probabilistic one with its nature tending towards a higher value of death factor for a higher age and lower fitness.
 
 <br>
 
-## Deaths
+## [Deaths](https://github.com/sayansil/Ecosystem/blob/master/Cpp/src/god.cpp#L317)
 
 The organisms selected for death in the previous step are removed from the current organism buffer and also from the master database containing the list of currently alive organisms. No records for dead organisms are kept.
 
 <br>
 
-## Mating
+## [Mating](https://github.com/sayansil/Ecosystem/blob/master/Cpp/src/god.cpp#L337)
 
 The mating activity can be divided into three significant phases:
 
@@ -62,15 +62,15 @@ The mating activity can be divided into three significant phases:
 
 **c) Mutation**
 
-### Matchmaking
+### [Matchmaking](https://github.com/sayansil/Ecosystem/blob/master/Cpp/src/god.cpp#L403)
 
 Pairs of organisms are selected from each individual species. No inter-species cross-breeding is currently supported in the simulation. The selection of parents is done on the basis of their fitness ​value, such that individuals with higher fitness have a higher chance of being selected for matchmaking and with other individuals of similar fitness. This ensures that unfit organisms do not pollute the gene pool of fit organisms ultimately leading to the downfall of the species, strengthening the concept of Genetic Learning as seen in real life. In the case of asexual reproduction, the pairs are selected just on the basis of fitness irrespective of gender.
 
-### Conceiving
+### [Conceiving](https://github.com/sayansil/Ecosystem/blob/master/Cpp/src/god.cpp#L199)
 
 Each pair attempts to conceive offspring at this stage. The successful conceiving of offspring depends on factors governed by the creator (user) as defined in the ​base.json file. Also, the number of offspring generated per activity of conceiving depends on similar factors set by the creator(user). For example, animals have a higher chance of conceiving offsprings but a lower number of offspring per conceiving; plants have a lower chance of successful offsprings but a higher number of offsprings for successful conceiving.
 
-### Mutation
+### [Mutation](https://github.com/sayansil/Ecosystem/blob/master/Cpp/src/god.cpp#L202)
 
 For diversity in the gene pool, some of the genes during the creation of offspring are modified. Due to a rather simple binary representation of chromosomes in the simulation framework, adding mutation is as simple as flipping random bits based on a predefined mutation probability.
 
@@ -80,15 +80,15 @@ For diversity in the gene pool, some of the genes during the creation of offspri
 
 The entire Simulation Framework has been divided into a hierarchy of classes to make our implementation modular and easier to maintain. We have used a modified form of polymorphism which will be explained a bit later to gain runtime performance.
 
-- **Entity**​ - This class is at the topmost level of the class hierarchy. Any class which is a part of the simulation framework has to be a subclass of Entity.
+- [**Entity**](https://github.com/sayansil/Ecosystem/blob/master/Cpp/include/entity.hpp) - This class is at the topmost level of the class hierarchy. Any class which is a part of the simulation framework has to be a subclass of Entity.
 
-  - **Organism**​ - This class is a direct subclass of Entity. Organism class has all the attributes and behaviour which are common to all organisms. Each organism has to be a subclass of this class.
+  - [**Organism**](https://github.com/sayansil/Ecosystem/blob/master/Cpp/include/organism.hpp)​ - This class is a direct subclass of Entity. Organism class has all the attributes and behaviour which are common to all organisms. Each organism has to be a subclass of this class.
 
-    - **Animal**​ - This class is a subclass of Organism and has the attributes and behaviour which are common to Animals only. For example, attributes like stamina, appetite, gender are present in Animals but not Plants.
+    - [**Animal**](https://github.com/sayansil/Ecosystem/blob/master/Cpp/include/animal.hpp) - This class is a subclass of Organism and has the attributes and behaviour which are common to Animals only. For example, attributes like stamina, appetite, gender are present in Animals but not Plants.
 
-    - **Plant**​ - This class is yet another subclass of Organism and has behaviours which are common to Plants only.
+    - [**Plant**](https://github.com/sayansil/Ecosystem/blob/master/Cpp/include/plant.hpp)​ - This class is yet another subclass of Organism and has behaviours which are common to Plants only.
 
-- **God** - ​ This class represents the user who has the power to modify the ecosystem. Since there can be only ​**ONE** ​user there can be ​**ONE** ​God **ONLY**.
+- [**God**](https://github.com/sayansil/Ecosystem/blob/master/Cpp/include/god.hpp) - ​ This class represents the user who has the power to modify the ecosystem. Since there can be only ​**ONE** ​user there can be ​**ONE** ​God **ONLY**.
 
 <br>
 
