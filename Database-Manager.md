@@ -2,9 +2,7 @@ A relational database is used to store all the real-time data during the course 
 
 The following types of tables are maintained in the project:
 
-## ECOSYSTEM_MASTER
-
-([in code](https://github.com/sayansil/Ecosystem/blob/master/Cpp/src/schema.cpp#L5))
+## [ECOSYSTEM_MASTER](https://github.com/sayansil/Ecosystem/blob/master/Cpp/src/schema.cpp#L5)
 
 This represents the master database of the simulation containing the live snapshot of the ongoing simulation.
 
@@ -27,9 +25,7 @@ static_fitness | FLOAT | "static_fitness" FLOAT NOT NULL
 
 This represents annual statistics for each species over the course of a simulation. Every species has their own table by the name STAT_<species-name>. Due to vast differences in the traits among the five kingdoms, we have different schemas for each of them as shown in the following sections.
 
-### Plants
-
-([in code](https://github.com/sayansil/Ecosystem/blob/master/Cpp/src/schema.cpp#L70))
+### [Plants](https://github.com/sayansil/Ecosystem/blob/master/Cpp/src/schema.cpp#L70)
 
 Name | Type | Schema
 --   | --   | --
@@ -66,9 +62,7 @@ average_death_factor | FLOAT | "average_death_factor" FLOAT NOT NULL
 
 <br>
 
-### Animals
-
-([in code](https://github.com/sayansil/Ecosystem/blob/master/Cpp/src/schema.cpp#L17))
+### [Animals](https://github.com/sayansil/Ecosystem/blob/master/Cpp/src/schema.cpp#L17)
 
 Name | Type | Schema
 --   | --   | --
