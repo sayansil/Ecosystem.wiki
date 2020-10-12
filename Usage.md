@@ -87,11 +87,11 @@ mkdir ../../data/json/animal/lion
 
 - Open and edit the pre-populated `base.json` and `modify.json` files for the species which were defined earlier. The files will be found inside the directories `data/json/<kingdom>/<species>`
 
-- Create the `keys.json` file in **Python** directory to use/test the webapp. Populate the parameter `API-KEYS` with a list of strings which are to be used as keys.
+- Create the `keys.json` file in **Python** directory to use/test the webapp. Populate the parameter `API-KEYS` with a list of strings that are to be used as keys.
 
 ```shell
 cd Python
-echo "{ "API-KEYS": ["api-key-2", "api-key-1"] }" > keys.json
+echo "{ \"API-KEYS\": [\"api-key-2\", \"api-key-1\"] }" > keys.json
 ```
 
 Replace the `api-key-1` and `api-key-2` with your desired keys.
