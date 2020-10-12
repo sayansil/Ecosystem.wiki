@@ -4,11 +4,11 @@ The input to our project consists of 3 json files namely ​base.json, current.j
 
 **The input files for every species is organized in the following manner:**
 
-_[ kingdom-name ] / [ species-name ] / base.json_
+_[ kingdom-name ] / [ species-name ] / [base.json](https://github.com/sayansil/Ecosystem/blob/master/Cpp/setup/setup.cpp#L119)_
 
-_[ kingdom-name ] / [ species-name ] / current.json_
+_[ kingdom-name ] / [ species-name ] / [current.json](https://github.com/sayansil/Ecosystem/blob/master/Cpp/setup/setup.cpp#L129)_
 
-_[ kingdom-name ] / [ species-name ] / modify.json_
+_[ kingdom-name ] / [ species-name ] / [modify.json](https://github.com/sayansil/Ecosystem/blob/master/Cpp/setup/setup.cpp#L124)_
 
 ---
 
@@ -26,7 +26,7 @@ These files contain the json representation of the **non-hereditary traits** of 
 
 ## Representation of an Organism
 
-### 1. Chromosomes
+### 1. [Chromosomes](https://github.com/sayansil/Ecosystem/blob/master/Cpp/include/organism.hpp#L36)
 
 **Type** : ordered list of Bits
 
@@ -49,7 +49,7 @@ These files contain the json representation of the **non-hereditary traits** of 
 
 Set of finite values that exhaustively define all hereditary traits (or possible traits) in an organism, which does not change during their lifetime. The smallest unit of a chromosome is called a gene. The final bit in the chromosome shall represent the gender of the organism.
 
-### 2. Non - hereditary Traits
+### 2. [Non - hereditary Traits](https://github.com/sayansil/Ecosystem/blob/master/Cpp/include/organism.hpp#L30)
 
 **Type** : unordered list of Float
 
@@ -77,7 +77,7 @@ Set of finite values that exhaustively define all non-hereditary traits (or poss
 |...          |...  |
 |max appetite |1000 |
 
-### 3. Dynamic Traits
+### 3. [Dynamic Traits](https://github.com/sayansil/Ecosystem/blob/master/Cpp/include/organism.hpp#L70)
 
 **Type** : unordered list of Float
 
@@ -105,13 +105,13 @@ Set of finite values that exhaustively define all dynamic traits (or possible tr
 |...        |...   |
 |appetite   |100   |
 
-### 4. Generation
+### 4. [Generation](https://github.com/sayansil/Ecosystem/blob/master/Cpp/include/organism.hpp#L64)
 
 **Type** : Integer
 
 Denotes the generation to which the organism was born. Organisms belonging to the same generation are termed siblings. Organisms born to the same parent are direct siblings.
 
-### 5. Fitness
+### 5. [Fitness](https://github.com/sayansil/Ecosystem/blob/master/Cpp/include/organism.hpp#L79)
 
 **Type** : Float
 
