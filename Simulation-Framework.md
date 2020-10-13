@@ -1,5 +1,5 @@
 
-<p align="center"><img src="https://ecosystem-simulation.web.app/res/life_cycle.jpeg"/></p>
+<p align="center"><img src="https://ecosystem-simulation.web.app/assets/img/life_cycle.jpeg"/></p>
 
 ## [Births](https://github.com/sayansil/Ecosystem/blob/master/Cpp/src/god.cpp#L207)
 
@@ -21,13 +21,13 @@ Factors such as _height_ and _weight_ are hugely dependent on the age by a prede
 
 **Some of the age dependencies are shown as follows:**
 
-<p align="center"><img src="https://ecosystem-simulation.web.app/res/graph_dp.jpeg"/></p>
-<p align="center"><img src="https://ecosystem-simulation.web.app/res/graph_h.jpeg"/></p>
-<p align="center"><img src="https://ecosystem-simulation.web.app/res/graph_w.jpeg"/></p>
-<p align="center"><img src="https://ecosystem-simulation.web.app/res/graph_mv.jpeg"/></p>
-<p align="center"><img src="https://ecosystem-simulation.web.app/res/graph_mst.jpeg"/></p>
-<p align="center"><img src="https://ecosystem-simulation.web.app/res/graph_msp.jpeg"/></p>
-<p align="center"><img src="https://ecosystem-simulation.web.app/res/graph_ma.jpeg"/></p>
+<p align="center"><img src="https://ecosystem-simulation.web.app/assets/img/graph_dp.jpeg"/></p>
+<p align="center"><img src="https://ecosystem-simulation.web.app/assets/img/graph_h.jpeg"/></p>
+<p align="center"><img src="https://ecosystem-simulation.web.app/assets/img/graph_w.jpeg"/></p>
+<p align="center"><img src="https://ecosystem-simulation.web.app/assets/img/graph_mv.jpeg"/></p>
+<p align="center"><img src="https://ecosystem-simulation.web.app/assets/img/graph_mst.jpeg"/></p>
+<p align="center"><img src="https://ecosystem-simulation.web.app/assets/img/graph_msp.jpeg"/></p>
+<p align="center"><img src="https://ecosystem-simulation.web.app/assets/img/graph_ma.jpeg"/></p>
 
 Where,
 _a, b, c, d, e_ ​are **mathematical constants**
