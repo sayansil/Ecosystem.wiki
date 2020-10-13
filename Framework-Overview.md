@@ -1,6 +1,6 @@
 <p align="center">
 <a href="https://github.com/sayansil/Ecosystem/wiki/Framework">
-  <img src="https://ecosystem-simulation.web.app/res/framework.jpeg" />
+  <img src="https://ecosystem-simulation.web.app/assets/img/framework.jpeg" />
 </a>
 </p>
 <br>
