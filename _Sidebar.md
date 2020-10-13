@@ -1,5 +1,5 @@
 <p align="center">
-<img height="50" width="50" src="https://ecosystem-simulation.web.app/res/eco_black.png" />
+<img height="50" width="50" src="https://ecosystem-simulation.web.app/assets/img/eco_black.png" />
 </p>
 
 <table align="center">
