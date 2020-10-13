@@ -1,7 +1,7 @@
 
 <p align="center">
 <a href="https://github.com/sayansil/Ecosystem">
-  <img src="https://raw.githubusercontent.com/sayansil/Ecosystem/master/docs/res/eco.png"/>
+  <img src="https://ecosystem-simulation.web.app/res/eco.png"/>
 </a>
 </p>
 
