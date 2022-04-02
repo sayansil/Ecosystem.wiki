@@ -25,8 +25,7 @@ cmake --preset <preset-name>
 cmake --build --preset <preset-name>
 ```
 
-The default presets for supported operating systems are below:
-| OS | Default Preset |
+| OS | Recommended Preset |
 |----|----------------|
 | Linux | `lin-gcc-rel` |
 | OSX | `osx-clang-rel` |
