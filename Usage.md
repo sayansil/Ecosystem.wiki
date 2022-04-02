@@ -24,6 +24,13 @@ cmake --preset <preset-name>
 cmake --build --preset <preset-name>
 ```
 
+The default presets for supported operating systems are below:
+| OS | Default Preset |
+|----|----------------|
+| Linux | `lin-gcc-rel` |
+| OSX | `osx-clang-rel` |
+| Windows | `win-msvc-rel` |
+
 - Create folders with the name of the required species in the directory of their kingdom.
 
 ```shell
