@@ -19,6 +19,7 @@ export ECOSYSTEM_ROOT=`pwd`
 - List all available build presets. Any of the listed presets can be used to build the project.
 
 ```shell
+cd Cpp
 cmake --list-presets
 cmake --preset <preset-name>
 cmake --build --preset <preset-name>
